@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Dycore</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="0.35" y2="1">
+            <stop offset="0" stop-color="#1E6FB8" /><stop offset="0.55" stop-color="#1A8CB4" /><stop offset="1" stop-color="#13ADA6" />
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#lg)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 33 V15 a4 4 0 0 1 8 0 V29" /><path d="M27 28 V10 a4 4 0 0 1 8 0 V28" />
+          <path d="M35 28 V12 a4 4 0 0 1 8 0 V30" /><path d="M43 30 V18 a4 4 0 0 1 8 0 V36 C51 45 46 51 39 53" />
+          <path d="M19 33 L14 27 a4 4 0 0 0 -6.2 5 L15 43" />
+        </g>
+        <path d="M7 52 C17 60 35 61 54 45" fill="none" stroke="#13ADA6" stroke-width="4.2" stroke-linecap="round" />
+      </svg>
+      <span class="wordmark">Dycore</span>
+    </span>
+    <span id="pill" class="pill gray">Desconectado</span>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="stopbar" hidden>
+    <button id="btnStop" class="stop">■ DETENER</button>
+  </div>
+
+  <nav class="tabs">
+    <button data-tab="dispositivo"><span class="ico">📡</span>Dispositivo</button>
+    <button data-tab="terapia"><span class="ico">✋</span>Terapia</button>
+    <button data-tab="manual"><span class="ico">🎚️</span>Manual</button>
+    <button data-tab="pacientes"><span class="ico">👤</span>Pacientes</button>
+    <button data-tab="historial"><span class="ico">📋</span>Historial</button>
+  </nav>
+
+  <div id="modal" hidden></div>
+  <div id="toast" role="status" hidden></div>
+
+  <script src="movimientos.js"></script>
+  <script src="sim.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

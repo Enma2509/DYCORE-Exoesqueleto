@@ -1,0 +1,4 @@
+// Android Gradle Plugin 9.5 (compatible con Gradle 9.7 de Android Studio 2026).
+plugins {
+    id 'com.android.application' version '9.5.1' apply false
+}
